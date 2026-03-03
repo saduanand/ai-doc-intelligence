@@ -1,0 +1,19 @@
+# LangGraph + LangChain
+langchain>=0.3.14
+langchain-openai>=0.2.14
+langchain-core>=0.3.28
+langgraph>=0.2.62
+langgraph-cli>=0.1.59
+
+# Azure AI Search
+azure-search-documents>=11.6.0b7
+azure-identity>=1.19.0
+
+# FastAPI server
+fastapi>=0.115.0
+uvicorn>=0.34.0
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+
+# Utilities
+python-dotenv>=1.0.1

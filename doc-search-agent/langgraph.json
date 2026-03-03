@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "doc_search_agent": "./src/graph.py:graph"
+  },
+  "env": ".env"
+}
